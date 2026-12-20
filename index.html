@@ -2,265 +2,276 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Mohamed Alaa - Software Engineer</title>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💻</text></svg>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Alaa — Software & AI Systems Engineer</title>
+    <meta name="description" content="Mohamed Alaa — Software & AI Systems Engineer specializing in production LLM orchestration, adversarial AI safety, security-hardened backends, and applied ML.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2323150E'/%3E%3Ccircle cx='50' cy='14' r='6' fill='%23F06418'/%3E%3Ctext x='11' y='44' font-family='sans-serif' font-weight='800' font-size='28' fill='%23FAF6F0'%3EMS%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Neural Network Canvas Background -->
-    <canvas id="neuralCanvas" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;display:block;pointer-events:none;"></canvas>
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <img src="Photo.jpg" alt="Mohamed Alaa" class="logo-img">
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
+    <!-- Floating Architectural Navigation -->
+    <header class="nav-wrapper" id="navbar">
+        <nav class="navbar" aria-label="Primary Navigation">
+            <a href="#home" class="brand">
+                <img src="Photo.jpg" alt="Mohamed Alaa" class="brand-avatar">
+                <div class="brand-text">
+                    <span class="brand-name">Mohamed Alaa</span>
+                    <span class="brand-tag">AI &amp; Systems</span>
+                </div>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#flagship" class="nav-link">Flagship</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
+            <div class="nav-actions">
+                <a href="Mohamed_Alaa_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn-nav-cv">
+                    <i class="fas fa-file-arrow-down"></i>
+                    <span>CV</span>
+                </a>
+                <a href="#contact" class="btn-nav-cta">Let's Talk</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION — Deep Espresso + Interactive 3D Sculpture -->
     <section id="home" class="hero">
+        <div class="hero-ambient-glow glow-1" aria-hidden="true"></div>
+        <div class="hero-ambient-glow glow-2" aria-hidden="true"></div>
+        <div class="hero-grid-overlay" aria-hidden="true"></div>
 
-        <div class="hero-content" style="position:relative;z-index:1;">
-            <div class="hero-text">
-                <p class="greeting">Hello, I'm</p>
-                <h1 class="name">Mohamed Alaa</h1>
-                <h2 class="title">Software Engineer</h2>
-                <p class="description">Motivated Software Engineering student with hands-on experience in full-stack web development and a strong foundation in object-oriented programming and backend development. Eager to learn modern technologies and contribute to innovative software products.</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+        <div class="container hero-container">
+            <div class="hero-left">
+                <div class="status-pill reveal">
+                    <span class="status-dot"></span>
+                    <span>Istanbul, T&uuml;rkiye &middot; Open to AI &amp; Systems Roles</span>
                 </div>
-                <div class="social-links">
-                    <a href="https://github.com/moashebl" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/mohamed-alaa-shebl" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="tel:+905011387764"><i class="fas fa-phone"></i></a>
-                    <a href="mailto:mohamed.alaashebl5@gmail.com"><i class="fas fa-envelope"></i></a>
+
+                <h1 class="hero-title reveal">
+                    Engineering <span class="text-gradient">Production AI</span> &amp; Hardened Systems.
+                </h1>
+
+                <p class="hero-subtitle reveal">
+                    I'm <strong>Mohamed Alaa</strong> — a Software &amp; AI Systems Engineer specializing in grounded LLM orchestration, adversarial AI safety, security-hardened cloud backends, and applied machine learning.
+                </p>
+
+                <div class="hero-role-rotator reveal">
+                    <span class="mono-prefix">&gt;</span>
+                    <span id="roleRotator" class="role-text">Production LLM Orchestration</span>
+                    <span class="role-caret"></span>
+                </div>
+
+                <div class="hero-ctas reveal">
+                    <a href="#flagship" class="btn btn-primary">
+                        <span>Explore Flagship Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="Mohamed_Alaa_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+                        <i class="fas fa-file-pdf"></i>
+                        <span>Download CV (Dec 2026)</span>
+                    </a>
+                </div>
+
+                <div class="hero-socials reveal">
+                    <a href="https://github.com/moashebl" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/mohamed-alaa-shebl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:mo.alaashebl@gmail.com" aria-label="Email" title="mo.alaashebl@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://forekeel.moshebl.site" target="_blank" rel="noopener noreferrer" class="social-pill-link">
+                        <i class="fas fa-rocket"></i>
+                        <span>forekeel.moshebl.site</span>
+                    </a>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="coding-panel">
-                    <div class="panel-header">
-                        <div class="mac-btns">
-                            <span class="mac-btn close"></span>
-                            <span class="mac-btn minimize"></span>
-                            <span class="mac-btn maximize"></span>
-                        </div>
-                        <div class="panel-tabs">
-                            <button class="panel-tab active" id="tab-code">main.py</button>
-                            <button class="panel-tab" id="tab-output">Output</button>
-                        </div>
+
+            <!-- Interactive 3D Cartoon Mohamed Stage -->
+            <div class="hero-right reveal">
+                <div class="stage-3d-shell" id="stage3dShell">
+                    <canvas id="hero3dCanvas" aria-label="Interactive 3D Cartoon Mohamed Alaa Coding and Greeting"></canvas>
+
+                    <div class="stage-hud-top">
+                        <span class="hud-badge"><span class="hud-pulse"></span> 3D DEV &middot; LIVE WORKSPACE</span>
+                        <span class="hud-hint"><i class="fas fa-hand-pointer"></i> Drag to orbit</span>
                     </div>
-                    <div class="panel-body">
-                        <div id="code-view">
-                            <pre><code id="typing-code"></code><span class="cursor">_</span></pre>
-                        </div>
-                        <div id="output-view" style="display: none;">
-                            <p class="cmd">> python main.py</p>
-                            <p id="output-text" style="display: none;">MOHAMED ALAA SHEBL</p>
-                            <p id="output-cursor" style="display: none;"><span class="cursor">_</span></p>
-                        </div>
+
+                    <div class="avatar-speech" id="avatarSpeech">
+                        <span class="speech-wave">👋</span>
+                        <span id="avatarSpeechText">Hey there! Welcome to my workspace!</span>
                     </div>
-                </div>
-            </div>
-        </div>
 
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2>About Me</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Software Engineer & Full Stack Developer</h3>
-                    <p>I'm a motivated Software Engineering student with hands-on experience in full-stack web development and a strong foundation in object-oriented programming and backend development. Currently based in Istanbul, Turkey, I demonstrate the ability to design, develop, and deploy complete software solutions through academic and personal projects.</p>
-                    <p>With expertise in modern web technologies including Next.js, TypeScript, Node.js, Express.js, and Java, I create scalable solutions that prioritize clean design, performance optimization, and user experience. I'm eager to learn modern technologies and contribute to innovative software products in a collaborative team environment.</p>
-                    <div class="about-info">
-                        <div class="info-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h4>Education</h4>
-                                <p>Bachelor of Engineering</p>
-                                <p>Istanbul Atlas University</p>
-                                <p>Graduating June 2027</p>
-                            </div>
+                    <div class="stage-hud-bottom">
+                        <div class="mode-switcher" role="group" aria-label="3D Character Animation">
+                            <button class="mode-btn active" data-mode="greeting" type="button">👋 Greeting</button>
+                            <button class="mode-btn" data-mode="coding" type="button">💻 Coding</button>
+                            <button class="mode-btn" data-mode="working" type="button">🚀 AI Work</button>
                         </div>
-                        <div class="info-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Istanbul, Turkey</p>
-                            </div>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-briefcase"></i>
-                            <div>
-                                <h4>Experience</h4>
-                                <p>Full Stack Development</p>
-                                <p>Web & Mobile Apps</p>
-                            </div>
-                        </div>
+                        <button class="pulse-btn" id="triggerPulseBtn" type="button" title="Say Hi / Celebrate">
+                            <i class="fas fa-sparkles fa-wand-magic-sparkles"></i>
+                        </button>
                     </div>
                 </div>
             </div>
         </div>
+
+        <!-- Impact Metrics Ribbon -->
+        <div class="container metrics-strip-wrap">
+            <div class="metrics-strip">
+                <div class="metric-card reveal">
+                    <div class="metric-val" data-count="1348" data-suffix="+">1,348+</div>
+                    <div class="metric-label">Automated Tests</div>
+                    <div class="metric-sub">87% coverage &middot; 100% UAT</div>
+                </div>
+                <div class="metric-card reveal">
+                    <div class="metric-val">v1.1.4</div>
+                    <div class="metric-label">Huawei AppGallery</div>
+                    <div class="metric-sub">Forekeel AI &middot; 0 rejections</div>
+                </div>
+                <div class="metric-card reveal">
+                    <div class="metric-val">4.31&times;</div>
+                    <div class="metric-label">Parallel Vision Speedup</div>
+                    <div class="metric-sub">+331.4% throughput on 2.5k X-rays</div>
+                </div>
+                <div class="metric-card reveal">
+                    <div class="metric-val" data-count="30" data-suffix="+">30+</div>
+                    <div class="metric-label">AI Red-Teaming Evals</div>
+                    <div class="metric-sub">Prompt-injection &amp; isolation</div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
+    <!-- FLAGSHIP PRODUCTION SPOTLIGHT — Warm Ivory Surface -->
+    <section id="flagship" class="section section-light flagship-section">
         <div class="container">
-            <div class="section-header">
-                <h2>Technical Skills</h2>
-                <div class="underline"></div>
+            <div class="section-heading reveal">
+                <span class="eyebrow">01 / FLAGSHIP PRODUCTION PLATFORM</span>
+                <h2>Forekeel AI</h2>
+                <p class="section-lead">An end-to-end AI inventory-planning &amp; supply-chain workspace live on Android (Huawei AppGallery) and Web for product SMEs.</p>
             </div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
+
+            <div class="flagship-grid">
+                <div class="flagship-copy reveal">
+                    <div class="flagship-meta">
+                        <span class="meta-chip chip-orange"><i class="fas fa-circle-check"></i> Live Production &middot; Sep 2026 &ndash; Present</span>
+                        <span class="meta-chip chip-brown">Lead AI &amp; Software Systems Engineer</span>
+                    </div>
+
+                    <p class="flagship-summary">
+                        Converts CSV/Excel stock, sales, and supplier sheets into <strong>30-day demand forecasts</strong>, stock-out alerts, supplier rankings, exact budget purchase plans, What-if simulations, and tool-grounded AI Q&amp;A.
+                    </p>
+
+                    <div class="pillar-list">
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fas fa-brain"></i></div>
+                            <div>
+                                <h4>Grounded Claude LLM &amp; Hallucination Defense</h4>
+                                <p>Read-only, tool-calling Anthropic Claude assistant over owner-scoped snapshots, verified deterministically for every figure, date, and ID against computed outputs.</p>
+                            </div>
                         </div>
-                        <div class="skill-item">
-                            <i class="fab fa-java"></i>
-                            <span>Java</span>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fas fa-shield-halved"></i></div>
+                            <div>
+                                <h4>AI Safety &amp; Red-Teaming Harness</h4>
+                                <p>30+ automated evaluation cases enforcing prompt-injection canaries, cross-tenant isolation, system-prompt leak detection, explicit AI consent, fair-use quotas, and hard cost caps.</p>
+                            </div>
                         </div>
-                        <div class="skill-item">
-                            <i class="fas fa-copyright"></i>
-                            <span>C</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i class="fas fa-lock"></i></div>
+                            <div>
+                                <h4>Production Security &amp; 1,348+ Tests</h4>
+                                <p>Passwordless OTP lockouts, non-enumerating email pools, circuit breakers, TLS <code>verify-full</code>, Android Keystore sessions, formula-injection sanitization, 45 beta runs, and 100% UAT.</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-palette"></i> Web Development</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>Next.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-node-js"></i>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-node"></i>
-                            <span>Express.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-cogs"></i>
-                            <span>REST APIs</span>
-                        </div>
+                    <div class="tech-row">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>Anthropic Claude</span>
+                        <span>Supabase PostgreSQL</span>
+                        <span>Flutter</span>
+                        <span>Vercel</span>
+                        <span>Render</span>
                     </div>
-                </div>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Database & Tools</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-leaf"></i>
-                            <span>MongoDB</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-project-diagram"></i>
-                            <span>Problem Solving</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-sitemap"></i>
-                            <span>Algorithms</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3><i class="fas fa-brain"></i> Computer Science</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fas fa-sitemap"></i>
-                            <span>Data Structures</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-calculator"></i>
-                            <span>Algorithms</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-robot"></i>
-                            <span>Machine Learning</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-cube"></i>
-                            <span>OOP</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-network-wired"></i>
-                            <span>Networking</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-desktop"></i>
-                            <span>Operating Systems</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3><i class="fas fa-language"></i> Languages</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
+                    <div class="flagship-actions">
+                        <a href="https://forekeel.moshebl.site" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                             <i class="fas fa-globe"></i>
-                            <span>English B2+</span>
+                            <span>Launch Live Web</span>
+                        </a>
+                        <a href="https://appgallery.huawei.com/app/C119561951" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fas fa-mobile-screen-button"></i>
+                            <span>Huawei AppGallery v1.1.4</span>
+                        </a>
+                        <button type="button" class="btn btn-ghost project-trigger" data-project="forekeel">
+                            <span>Full Case Study</span>
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flagship-visual reveal">
+                    <div class="showcase-3d-frame tilt-3d" data-project="forekeel">
+                        <div class="frame-chrome">
+                            <span class="dot d-orange"></span>
+                            <span class="dot d-amber"></span>
+                            <span class="dot d-sand"></span>
+                            <span class="frame-url">forekeel.moshebl.site</span>
                         </div>
-                        <div class="skill-item">
-                            <i class="fas fa-star"></i>
-                            <span>Arabic Native</span>
+                        <div class="frame-media">
+                            <img src="projects screenshots/Forekeel/dashboard.png" alt="Forekeel AI Supply Chain Dashboard" loading="lazy">
                         </div>
-                        <div class="skill-item">
-                            <i class="fas fa-flag"></i>
-                            <span>Turkish A2</span>
+                        <div class="frame-mobile-badges">
+                            <div class="frame-mobile-badge">
+                                <i class="fas fa-vial-circle-check"></i>
+                                <div>
+                                    <strong>1,348+ Tests</strong>
+                                    <span>87% Coverage</span>
+                                </div>
+                            </div>
+                            <div class="frame-mobile-badge">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <strong>Zero Rejections</strong>
+                                    <span>AppGallery Approved</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-stat stat-top">
+                            <i class="fas fa-vial-circle-check"></i>
+                            <div>
+                                <strong>1,348+ Tests</strong>
+                                <span>87% Coverage</span>
+                            </div>
+                        </div>
+                        <div class="floating-stat stat-bottom">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <strong>Zero Rejections</strong>
+                                <span>AppGallery Approved</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -268,316 +279,628 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
+    <!-- SELECTED ENGINEERING & AI PROJECTS — Warm White with 3D Tilt Cards -->
+    <section id="projects" class="section section-cream">
         <div class="container">
-            <div class="section-header">
-                <h2>Experience & Education</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">JUNE 2027</span>
-                        <h3>Bachelor of Engineering in Software Engineering</h3>
-                        <h4>Istanbul Atlas University – Istanbul, Turkey</h4>
-                        <p>Comprehensive study of software development principles, including object-oriented programming, data structures, algorithms, and system architecture. Engaged in academic projects using Java, C, and full-stack web technologies.</p>
-                        <ul>
-                            <li>Gained hands-on experience with programming languages such as Java, C, and JavaScript through both coursework and projects</li>
-                            <li>Developed academic projects including a student management system in Java and full-stack web applications using Node.js and Next.js</li>
-                            <li>Built a solid understanding of operating systems, networking protocols, and database design</li>
-                            <li>Applied theoretical knowledge in real-world projects involving problem-solving, system analysis, and efficient coding practices</li>
-                        </ul>
-                        <p><strong>Relevant coursework:</strong></p>
-                        <ul>
-                            <li><strong>Operating Systems:</strong> Process management, memory handling, file systems</li>
-                            <li><strong>Computer Networking:</strong> OSI model, TCP/IP, socket programming</li>
-                            <li><strong>AI Modeling:</strong> Introduction to machine learning, logic-based AI, basic modeling techniques</li>
-                            <li><strong>Data Structures & Algorithms:</strong> Linked lists, trees, sorting, searching algorithms</li>
-                            <li><strong>Web Development:</strong> Frontend and backend development using modern frameworks</li>
-                            <li><strong>Software Engineering Principles:</strong> Agile methodology, software lifecycle, requirement analysis</li>
-                        </ul>
-                    </div>
+            <div class="section-header-split reveal">
+                <div>
+                    <span class="eyebrow">02 / SELECTED WORK</span>
+                    <h2>Engineering &amp; AI Projects</h2>
+                    <p class="section-lead">Production systems, security-hardened platforms, parallel computing benchmarks, and from-scratch ML engines.</p>
                 </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Ongoing</span>
-                        <h3>Full Stack Developer</h3>
-                        <h4>Freelance & Personal Projects</h4>
-                        <p>Building modern web applications using React, Node.js, Laravel, and various other technologies. 
-                        Specialized in creating responsive, user-friendly interfaces and robust backend systems.</p>
-                        <ul>
-                            <li>Developed multiple full-stack applications</li>
-                            <li>Implemented RESTful APIs and database solutions</li>
-                            <li>Created responsive UI/UX designs</li>
-                            <li>Worked with modern development tools and practices</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-icon">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Projects</span>
-                        <h3>Mobile App Development</h3>
-                        <h4>React Native</h4>
-                        <p>Developed cross-platform mobile applications for iOS and Android using React Native, 
-                        focusing on performance and user experience.</p>
-                    </div>
+                <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                    <button class="filter-btn active" data-filter="all" type="button">All (7)</button>
+                    <button class="filter-btn" data-filter="production" type="button">Production &amp; AI</button>
+                    <button class="filter-btn" data-filter="systems" type="button">Systems &amp; HPC</button>
+                    <button class="filter-btn" data-filter="ml-web3" type="button">ML &amp; Web3</button>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2>Featured Projects</h2>
-                <div class="underline"></div>
-                <p>Here are some of my recent projects showcasing my skills and expertise</p>
-            </div>
-            <div class="projects-grid">
-                <!-- Native -->
-                <div class="project-card" data-project="native">
-                    <div class="project-image">
-                        <img src="projects screenshots/Native/Screenshot 2025-10-18 235359.png" alt="Native Clothiers">
-                    </div>
-                    <div class="project-content">
-                        <h3>Native Clothiers</h3>
-                        <h4>WEB-SITE</h4>
-                        <p>A responsive and modern web application built using Next.js and TypeScript.</p>
-                        <div class="project-tags">
-                            <span>Next.js</span><span>TypeScript</span><span>CSS</span>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- MoGo -->
+                <article class="project-card tilt-3d reveal" data-project="mogo" data-category="production">
+                    <div class="card-visual visual-svg">
+                        <div class="svg-banner banner-espresso">
+                            <div class="banner-kicker">MULTI-TENANT &middot; RTL ARABIC</div>
+                            <div class="banner-title">MoGo Delivery</div>
+                            <div class="arch-nodes">
+                                <span class="arch-pill">Flutter Android</span>
+                                <span class="arch-arrow">&harr;</span>
+                                <span class="arch-pill accent">PG RLS + RPCs</span>
+                                <span class="arch-arrow">&harr;</span>
+                                <span class="arch-pill">Next.js Portals</span>
+                            </div>
+                            <div class="banner-metric">145+ Flutter &amp; SQL Tests &middot; FCM HTTP v1</div>
                         </div>
-                        <a href="https://github.com/moashebl/Native" target="_blank" class="project-link" onclick="event.stopPropagation()">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
+                        <span class="card-date">Jun 2026 &ndash; Present</span>
                     </div>
-                </div>
-
-                <!-- FreshChain -->
-                <div class="project-card" data-project="freshchain">
-                    <div class="project-image">
-                        <img src="projects screenshots/FreshChain/Screenshot 2025-12-11 010123.png" alt="FreshChain">
-                    </div>
-                    <div class="project-content">
-                        <h3>FreshChain</h3>
-                        <h4>Blockchain Supply Chain</h4>
-                        <p>Decentralized food supply chain tracking system on Ethereum Sepolia testnet.</p>
-                        <div class="project-tags">
-                            <span>Solidity</span><span>Ethereum</span><span>Hardhat</span>
+                    <div class="card-body">
+                        <div class="card-role">Lead Engineer &middot; Client Platform</div>
+                        <h3>MoGo — Multi-Tenant Food Delivery</h3>
+                        <p>Arabic-first (RTL) delivery platform for Egypt with PostgreSQL Row-Level Security, atomic PL/pgSQL RPCs, geolocated Flutter app, and Next.js Admin/Merchant portals.</p>
+                        <div class="card-tags">
+                            <span>Flutter</span><span>Next.js</span><span>PostgreSQL RLS</span><span>Supabase</span><span>FCM</span>
                         </div>
-                        <a href="https://github.com/moashebl/FreshChain" target="_blank" class="project-link" onclick="event.stopPropagation()">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
+                        <div class="card-footer">
+                            <div class="card-links">
+                                <a href="https://mogo.moshebl.site" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><i class="fas fa-globe"></i> Web</a>
+                                <a href="https://admin.moshebl.site" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><i class="fas fa-user-shield"></i> Admin</a>
+                                <a href="https://restaurant.moshebl.site" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><i class="fas fa-store"></i> Merchant</a>
+                            </div>
+                            <span class="inspect-cue">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </div>
                     </div>
-                </div>
+                </article>
+
+                <!-- Parallel Medical Image Processing -->
+                <article class="project-card tilt-3d reveal" data-project="parallel-vision" data-category="systems">
+                    <div class="card-visual visual-svg">
+                        <div class="svg-banner banner-terracotta">
+                            <div class="banner-kicker">HIGH-PERFORMANCE COMPUTING</div>
+                            <div class="banner-title">4.31&times; Speedup</div>
+                            <div class="perf-bars">
+                                <div class="perf-row"><span>1 Worker</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span>26.10s</span></div>
+                                <div class="perf-row"><span>8 Workers</span><div class="bar-track"><div class="bar-fill orange" style="width:23%"></div></div><span>6.05s</span></div>
+                            </div>
+                            <div class="banner-metric">2,500 Chest X-Rays &middot; 92.7% Eff. @ 2 Workers</div>
+                        </div>
+                        <span class="card-date">Dec 2026</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-role">Systems &amp; Parallel Computing</div>
+                        <h3>Parallel Medical Image Processing &amp; Scaling</h3>
+                        <p>Multiprocessing OpenCV pipeline (Gaussian blur, CLAHE, Canny) across 2,500 chest X-rays with Amdahl's Law &amp; Karp-Flatt modeling in a Streamlit benchmark suite.</p>
+                        <div class="card-tags">
+                            <span>Python</span><span>Multiprocessing</span><span>OpenCV</span><span>Streamlit</span><span>pytest</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="metric-inline"><i class="fas fa-gauge-high"></i> +331.4% Throughput</span>
+                            <span class="inspect-cue">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Hardware-Integrated Manufacturing API (IDP) -->
+                <article class="project-card tilt-3d reveal" data-project="idp" data-category="systems">
+                    <div class="card-visual visual-svg">
+                        <div class="svg-banner banner-walnut">
+                            <div class="banner-kicker">INTERDISCIPLINARY ENGINEERING (IDP)</div>
+                            <div class="banner-title">Hardware Polling API</div>
+                            <div class="arch-nodes">
+                                <span class="arch-pill">EN/TR Web UI</span>
+                                <span class="arch-arrow">&rarr;</span>
+                                <span class="arch-pill accent">State Machine</span>
+                                <span class="arch-arrow">&rarr;</span>
+                                <span class="arch-pill">X-API-Key Sim</span>
+                            </div>
+                            <div class="banner-metric">JWT Auth &middot; 409 Conflict Guards &middot; pytest</div>
+                        </div>
+                        <span class="card-date">Dec 2026</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-role">Hardware-Integrated REST Platform</div>
+                        <h3>Manufacturing API &amp; Device Simulator</h3>
+                        <p>Bilingual (EN/TR) manufacturing platform, operator queue, and X-API-Key hardware polling simulator enforcing strict order/device state-machine transitions.</p>
+                        <div class="card-tags">
+                            <span>FastAPI</span><span>SQLAlchemy</span><span>JWT</span><span>REST</span><span>pytest</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="metric-inline"><i class="fas fa-microchip"></i> Strict 409 State Guards</span>
+                            <span class="inspect-cue">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </div>
+                </article>
 
                 <!-- Neural Network Character Recognition -->
-                <div class="project-card" data-project="ann">
-                    <div class="project-image">
-                        <img src="projects screenshots/Character recognation/main gui.jpeg" alt="ANN Character Recognition">
+                <article class="project-card tilt-3d reveal" data-project="ann" data-category="ml-web3">
+                    <div class="card-visual">
+                        <img src="projects screenshots/Character recognation/main gui.jpeg" alt="Neural Network Character Recognition Studio" loading="lazy">
+                        <span class="card-date">Apr 2026</span>
                     </div>
-                    <div class="project-content">
+                    <div class="card-body">
+                        <div class="card-role">From-Scratch Deep Learning</div>
                         <h3>Neural Network Character Recognition</h3>
-                        <h4>Deep Learning & GUI App</h4>
-                        <p>From-scratch MLP using NumPy for handwritten character recognition with a Tkinter GUI.</p>
-                        <div class="project-tags">
-                            <span>Python</span><span>NumPy</span><span>Tkinter</span>
+                        <p>NumPy Multi-Layer Perceptron built from scratch (forward pass, backprop, ReLU/Sigmoid, early stopping) on 120k+ samples with a multithreaded Tkinter studio.</p>
+                        <div class="card-tags">
+                            <span>Python</span><span>NumPy</span><span>MLP</span><span>Tkinter</span>
                         </div>
-                        <a href="https://github.com/moashebl/Character-Recognition" target="_blank" class="project-link" onclick="event.stopPropagation()">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
+                        <div class="card-footer">
+                            <div class="card-links">
+                                <a href="https://github.com/moashebl/Character-Recognition" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><i class="fab fa-github"></i> Repository</a>
+                            </div>
+                            <span class="inspect-cue">7 Screenshots <i class="fas fa-images"></i></span>
+                        </div>
                     </div>
-                </div>
+                </article>
+
+                <!-- TeleBot -->
+                <article class="project-card tilt-3d reveal" data-project="telebot" data-category="systems">
+                    <div class="card-visual visual-svg">
+                        <div class="svg-banner banner-espresso-alt">
+                            <div class="banner-kicker">ASYNC BACKEND SYSTEMS</div>
+                            <div class="banner-title">TeleBot Pipeline</div>
+                            <div class="arch-nodes">
+                                <span class="arch-pill">asyncio</span>
+                                <span class="arch-arrow">&rarr;</span>
+                                <span class="arch-pill accent">Redis Bucket</span>
+                                <span class="arch-arrow">&rarr;</span>
+                                <span class="arch-pill">0.1s Cache Hit</span>
+                            </div>
+                            <div class="banner-metric">50MB Guard &middot; Docker Compose &middot; Telemetry</div>
+                        </div>
+                        <span class="card-date">Jun 2026</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-role">High-Throughput Media Engine</div>
+                        <h3>TeleBot — Async Rate-Limited Pipeline</h3>
+                        <p>Multi-platform async Telegram ingestion pipeline with Redis token-bucket rate limiting, concurrency semaphores, URL-hash caching (0.1s hits), and Docker Compose.</p>
+                        <div class="card-tags">
+                            <span>Python asyncio</span><span>Redis</span><span>PostgreSQL</span><span>Docker</span><span>yt-dlp</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="metric-inline"><i class="fas fa-bolt"></i> 0.1s Cached Delivery</span>
+                            <span class="inspect-cue">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FreshChain -->
+                <article class="project-card tilt-3d reveal" data-project="freshchain" data-category="ml-web3">
+                    <div class="card-visual">
+                        <img src="projects screenshots/FreshChain/Screenshot 2025-12-11 010123.png" alt="FreshChain Blockchain Supply Chain" loading="lazy">
+                        <span class="card-date">Jan 2026</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-role">Decentralized Provenance DApp</div>
+                        <h3>FreshChain — Blockchain Supply Chain</h3>
+                        <p>Role-permissioned Solidity smart contracts deployed on Ethereum Sepolia with Hardhat, Ethers.js, and immutable QR provenance verification across stakeholders.</p>
+                        <div class="card-tags">
+                            <span>Solidity</span><span>Ethereum Sepolia</span><span>Hardhat</span><span>Ethers.js</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="card-links">
+                                <a href="https://github.com/moashebl/FreshChain" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><i class="fab fa-github"></i> Repository</a>
+                            </div>
+                            <span class="inspect-cue">5 Screenshots <i class="fas fa-images"></i></span>
+                        </div>
+                    </div>
+                </article>
 
                 <!-- Student Performance Prediction -->
-                <div class="project-card" data-project="student-performance">
-                    <div class="project-image">
-                        <img src="projects screenshots/Student Performance Prediction/ml_dashboard.png" alt="Student Performance Prediction">
+                <article class="project-card tilt-3d reveal" data-project="student-performance" data-category="ml-web3">
+                    <div class="card-visual">
+                        <img src="projects screenshots/Student Performance Prediction/ml_dashboard.png" alt="Student Performance Prediction ML Dashboard" loading="lazy">
+                        <span class="card-date">Dec 2025</span>
                     </div>
-                    <div class="project-content">
+                    <div class="card-body">
+                        <div class="card-role">Supervised ML Benchmark</div>
                         <h3>Student Performance Prediction</h3>
-                        <h4>Machine Learning Analytics</h4>
-                        <p>End-to-end predictive analytics using Random Forests to forecast student outcomes.</p>
-                        <div class="project-tags">
-                            <span>Python</span><span>Scikit-Learn</span><span>Pandas</span>
+                        <p>Academic-outcome predictor across 6,608 records and 19 features, benchmarking Linear Regression against a dropout-regularized neural network in TensorFlow &amp; scikit-learn.</p>
+                        <div class="card-tags">
+                            <span>TensorFlow</span><span>scikit-learn</span><span>pandas</span><span>Python</span>
                         </div>
-                        <a href="https://github.com/moashebl/Student_Performance_Prediction" target="_blank" class="project-link" onclick="event.stopPropagation()">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
+                        <div class="card-footer">
+                            <div class="card-links">
+                                <a href="https://github.com/moashebl/Student_Performance_Prediction" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><i class="fab fa-github"></i> Repository</a>
+                            </div>
+                            <span class="inspect-cue">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE — Deep Espresso Architectural Band -->
+    <section id="experience" class="section section-dark">
+        <div class="container">
+            <div class="section-heading section-heading-light reveal">
+                <span class="eyebrow eyebrow-light">03 / CAREER TIMELINE</span>
+                <h2>Professional Experience</h2>
+                <p class="section-lead">Hands-on AI engineering, computer vision, backend systems, and production web delivery across international teams.</p>
+            </div>
+
+            <div class="exp-timeline">
+                <!-- BluSense AI -->
+                <article class="exp-card reveal">
+                    <div class="exp-marker">
+                        <span class="exp-dot"></span>
+                        <span class="exp-period">Jul 2026 &ndash; Sep 2026</span>
+                    </div>
+                    <div class="exp-content">
+                        <div class="exp-header">
+                            <div>
+                                <h3>AI Engineer Intern &mdash; Smart Beauty</h3>
+                                <div class="exp-company">BluSense AI</div>
+                            </div>
+                            <span class="exp-loc"><i class="fas fa-location-dot"></i> Istanbul, T&uuml;rkiye (On-Site)</span>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Built reproducible computer-vision pipelines for targeted skin-image collection, pixel-level annotation (Roboflow), dataset cleaning, label validation, and Python preprocessing for dermatological analysis.</li>
+                            <li>Developed LLM, retrieval-augmented generation (RAG), and AI agent workflows packaged behind structured REST APIs and Dockerized services, supporting iterative model and dataset evaluation.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span>Computer Vision</span><span>Roboflow</span><span>LLM &amp; RAG</span><span>AI Agents</span><span>Docker</span><span>REST APIs</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FlyRank AI -->
+                <article class="exp-card reveal">
+                    <div class="exp-marker">
+                        <span class="exp-dot"></span>
+                        <span class="exp-period">Jul 2026 &ndash; Aug 2026</span>
+                    </div>
+                    <div class="exp-content">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Backend AI Engineering Intern</h3>
+                                <div class="exp-company">FlyRank AI</div>
+                            </div>
+                            <span class="exp-loc"><i class="fas fa-globe-americas"></i> USA (Remote)</span>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Engineered Python (FastAPI) and Node.js/Express RESTful backend services connected to PostgreSQL and Supabase, implementing Redis caching, strict Pydantic request validation, schema design, and rate-limiting.</li>
+                            <li>Benchmarked hand-built vs. AI-generated FastAPI services (<a href="https://github.com/moashebl/Task-API" target="_blank" rel="noopener noreferrer" class="inline-link">Task-API <i class="fas fa-arrow-up-right-from-square"></i></a>), defining strict API contract and error specs.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span>FastAPI</span><span>Node.js</span><span>PostgreSQL</span><span>Supabase</span><span>Redis</span><span>Pydantic</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- The Global EcoSystem -->
+                <article class="exp-card reveal">
+                    <div class="exp-marker">
+                        <span class="exp-dot"></span>
+                        <span class="exp-period">Dec 2025 &ndash; Jun 2026</span>
+                    </div>
+                    <div class="exp-content">
+                        <div class="exp-header">
+                            <div>
+                                <h3>Software Engineer</h3>
+                                <div class="exp-company">
+                                    The Global EcoSystem &middot;
+                                    <a href="https://theglobalecosystem.org" target="_blank" rel="noopener noreferrer" class="inline-link">theglobalecosystem.org <i class="fas fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                            <span class="exp-loc"><i class="fas fa-laptop-code"></i> Istanbul, T&uuml;rkiye (Remote)</span>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Built and maintained the production web platform and admin dashboard (Next.js, Node.js, Laravel); implemented authentication hardening, RBAC, server-side validation, and API latency/SEO optimization while coordinating interns.</li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span>Next.js</span><span>Node.js</span><span>Laravel</span><span>RBAC</span><span>Auth Hardening</span><span>SEO</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS — Structured 4-Domain Bento on Warm White -->
+    <section id="skills" class="section section-light">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">04 / TECHNICAL STACK</span>
+                <h2>Core Capabilities</h2>
+                <p class="section-lead">Spanning grounded LLM systems, application &amp; database security, high-throughput backends, and cross-platform delivery.</p>
+            </div>
+
+            <div class="skills-bento">
+                <div class="skill-panel tilt-3d reveal">
+                    <div class="skill-panel-head">
+                        <div class="skill-icon"><i class="fas fa-microchip"></i></div>
+                        <div>
+                            <span class="skill-num">01</span>
+                            <h3>AI, LLM &amp; Machine Learning</h3>
+                        </div>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Anthropic Claude API</span>
+                        <span>Tool-Calling Agents</span>
+                        <span>RAG</span>
+                        <span>Hallucination Grounding</span>
+                        <span>AI Red-Teaming &amp; Evals</span>
+                        <span>NLP</span>
+                        <span>Computer Vision</span>
+                        <span>Neural Networks (MLP)</span>
+                        <span>PyTorch</span>
+                        <span>TensorFlow</span>
+                        <span>scikit-learn</span>
+                        <span>NumPy &amp; pandas</span>
+                        <span>Roboflow</span>
                     </div>
                 </div>
 
-                <!-- Task Manager -->
-                <div class="project-card" data-project="task-manager">
-                    <div class="project-image">
-                        <img src="projects screenshots/Task Manager/dashboard.png" alt="Task Manager">
-                    </div>
-                    <div class="project-content">
-                        <h3>Task Manager</h3>
-                        <h4>Full-Stack Web Application</h4>
-                        <p>A simple task management web application built with Node.js and Express.js.</p>
-                        <div class="project-tags">
-                            <span>Node.js</span><span>Express.js</span><span>HTML</span>
+                <div class="skill-panel tilt-3d reveal">
+                    <div class="skill-panel-head">
+                        <div class="skill-icon"><i class="fas fa-shield-virus"></i></div>
+                        <div>
+                            <span class="skill-num">02</span>
+                            <h3>Cybersecurity &amp; AppSec</h3>
                         </div>
-                        <a href="https://github.com/moashebl/Task-Manager" target="_blank" class="project-link" onclick="event.stopPropagation()">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Prompt-Injection Defense</span>
+                        <span>Cross-Tenant Isolation</span>
+                        <span>PostgreSQL RLS</span>
+                        <span>RBAC</span>
+                        <span>Passwordless OTP &amp; Lockouts</span>
+                        <span>TLS verify-full</span>
+                        <span>Formula-Injection Sanitization</span>
+                        <span>SOAR</span>
+                        <span>NIDS</span>
+                        <span>Threat Intel (STIX)</span>
                     </div>
                 </div>
 
-                <!-- Student Management System -->
-                <div class="project-card" data-project="student-management">
-                    <div class="project-image">
-                        <img src="projects screenshots/Student Management System/cli.png" alt="Student Management System">
-                    </div>
-                    <div class="project-content">
-                        <h3>Student Management System</h3>
-                        <h4>Console-Based Java App</h4>
-                        <p>A console-based application developed in Java to manage student records and courses.</p>
-                        <div class="project-tags">
-                            <span>Java</span><span>OOP</span><span>File I/O</span>
+                <div class="skill-panel tilt-3d reveal">
+                    <div class="skill-panel-head">
+                        <div class="skill-icon"><i class="fas fa-server"></i></div>
+                        <div>
+                            <span class="skill-num">03</span>
+                            <h3>Backend &amp; Distributed Systems</h3>
                         </div>
-                        <a href="https://github.com/moashebl/Student-management-System" target="_blank" class="project-link" onclick="event.stopPropagation()">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>Node.js &amp; Express.js</span>
+                        <span>PostgreSQL</span>
+                        <span>PL/pgSQL</span>
+                        <span>Supabase</span>
+                        <span>Redis</span>
+                        <span>SQLAlchemy</span>
+                        <span>REST APIs</span>
+                        <span>Multiprocessing &amp; HPC</span>
+                        <span>OpenCV</span>
+                        <span>Solidity / Ethereum</span>
+                        <span>C# &amp; Java</span>
+                    </div>
+                </div>
+
+                <div class="skill-panel tilt-3d reveal">
+                    <div class="skill-panel-head">
+                        <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                        <div>
+                            <span class="skill-num">04</span>
+                            <h3>Clients, Cloud &amp; QA</h3>
+                        </div>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Flutter &amp; Dart</span>
+                        <span>Riverpod</span>
+                        <span>TypeScript</span>
+                        <span>Next.js &amp; React</span>
+                        <span>Docker</span>
+                        <span>Render &amp; Vercel</span>
+                        <span>Netlify</span>
+                        <span>Firebase (FCM)</span>
+                        <span>Git &amp; GitHub</span>
+                        <span>pytest</span>
+                        <span>Playwright</span>
+                        <span>ruff &amp; CI/CD</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <!-- RESEARCH & EDUCATION — Editorial Contrast Split -->
+    <section id="research" class="section section-cream">
         <div class="container">
-            <div class="section-header">
-                <h2>Get In Touch</h2>
-                <div class="underline"></div>
-                <p>Feel free to reach out for collaborations or just a friendly hello</p>
+            <div class="section-heading reveal">
+                <span class="eyebrow">05 / RESEARCH &amp; ACADEMICS</span>
+                <h2>Cybersecurity Research &amp; Education</h2>
             </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>Email</h3>
-                            <a href="mailto:mohamed.alaashebl5@gmail.com">mohamed.alaashebl5@gmail.com</a>
+
+            <div class="editorial-split">
+                <!-- Cybersecurity Research (Espresso Feature Card) -->
+                <article class="research-card reveal">
+                    <div class="research-badge">
+                        <i class="fas fa-flask"></i>
+                        <span>CYBERSECURITY RESEARCH &middot; DEC 2026</span>
+                    </div>
+                    <h3>AI-Driven Cyber Threat Detection and Response</h3>
+                    <div class="research-org">Istanbul Atlas University</div>
+                    <p>Co-authored a literature synthesis evaluating ML/DL anomaly detection &amp; NIDS (UNSW-NB15, CICIDS-2017, CSE-CIC-IDS2018), CNN malware classification, SOAR playbooks, NLP phishing detection, and Cyber Threat Intelligence (STIX/OpenIOC).</p>
+                    <p>Analyzed critical AI security failure modes &mdash; adversarial evasion, data poisoning, alert fatigue, and non-English phishing gaps &mdash; synthesizing defenses combining adversarial training, Explainable AI (XAI), and human-in-the-loop SOC workflows.</p>
+                    <div class="research-tags">
+                        <span>ML/DL NIDS</span>
+                        <span>SOAR</span>
+                        <span>NLP Phishing</span>
+                        <span>CTI (STIX)</span>
+                        <span>Explainable AI</span>
+                        <span>Adversarial Defense</span>
+                    </div>
+                </article>
+
+                <!-- Education + Languages Card (Warm White Card) -->
+                <article class="education-card reveal">
+                    <div class="edu-top">
+                        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div>
+                            <span class="edu-date">Sep 2023 &ndash; Jun 2027</span>
+                            <h3>Istanbul Atlas University</h3>
+                            <p class="edu-degree">B.Eng. in Software Engineering (100% English Curriculum)</p>
+                            <p class="edu-loc"><i class="fas fa-map-pin"></i> Istanbul, T&uuml;rkiye</p>
                         </div>
                     </div>
 
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>Phone</h3>
-                            <a href="tel:+905011387764">+90 501 138 7764</a>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>Location</h3>
-                            <p>Istanbul, Turkey</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fab fa-linkedin"></i>
-                        </div>
-                        <div class="contact-text">
-                            <h3>LinkedIn</h3>
-                            <a href="https://www.linkedin.com/in/mohamed-alaa-shebl" target="_blank">Mohamed Alaa Shebl</a>
+                    <div class="edu-block">
+                        <h4>Relevant Coursework</h4>
+                        <div class="course-chips">
+                            <span>Artificial Intelligence</span>
+                            <span>Artificial Neural Networks</span>
+                            <span>Machine Learning</span>
+                            <span>Computer Vision</span>
+                            <span>Cybersecurity</span>
+                            <span>Parallel &amp; Distributed Systems</span>
+                            <span>Operating Systems</span>
+                            <span>PostgreSQL DBMS</span>
+                            <span>Software Architecture</span>
+                            <span>Computer Networks</span>
+                            <span>Software Testing &amp; QA</span>
+                            <span>Data Structures &amp; Algorithms</span>
+                            <span>Blockchain Systems</span>
                         </div>
                     </div>
 
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fab fa-github"></i>
+                    <div class="edu-block">
+                        <h4>Languages</h4>
+                        <div class="lang-grid">
+                            <div class="lang-item">
+                                <strong>Arabic</strong>
+                                <span>Native</span>
+                            </div>
+                            <div class="lang-item">
+                                <strong>English</strong>
+                                <span>Professional</span>
+                            </div>
+                            <div class="lang-item">
+                                <strong>Turkish</strong>
+                                <span>Intermediate</span>
+                            </div>
                         </div>
-                        <div class="contact-text">
-                            <h3>GitHub</h3>
-                            <a href="https://github.com/moashebl" target="_blank">moashebl</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION — Warm Espresso + Ivory Form -->
+    <section id="contact" class="section section-dark contact-section">
+        <div class="container">
+            <div class="contact-shell reveal">
+                <div class="contact-left">
+                    <span class="eyebrow eyebrow-light">06 / GET IN TOUCH</span>
+                    <h2>Let's build something reliable &amp; ambitious.</h2>
+                    <p>Available for AI Systems Engineering, Backend/Full-Stack roles, security-hardened SaaS builds, and research collaborations.</p>
+
+                    <div class="contact-list">
+                        <a href="mailto:mo.alaashebl@gmail.com" class="contact-row">
+                            <div class="c-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="c-label">Email</span>
+                                <span class="c-value">mo.alaashebl@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+905011387764" class="contact-row">
+                            <div class="c-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span class="c-label">Phone</span>
+                                <span class="c-value">+90 501 138 7764</span>
+                            </div>
+                        </a>
+                        <div class="contact-row">
+                            <div class="c-icon"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <span class="c-label">Location</span>
+                                <span class="c-value">Istanbul, T&uuml;rkiye</span>
+                            </div>
                         </div>
+                        <a href="https://linkedin.com/in/mohamed-alaa-shebl" target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <div class="c-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div>
+                                <span class="c-label">LinkedIn</span>
+                                <span class="c-value">linkedin.com/in/mohamed-alaa-shebl</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/moashebl" target="_blank" rel="noopener noreferrer" class="contact-row">
+                            <div class="c-icon"><i class="fab fa-github"></i></div>
+                            <div>
+                                <span class="c-label">GitHub</span>
+                                <span class="c-value">github.com/moashebl</span>
+                            </div>
+                        </a>
                     </div>
                 </div>
 
-                <div class="contact-form">
-                    <form id="contactForm" action="https://formspree.io/f/xaqvaypr" method="POST">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <div class="contact-right">
+                    <form id="contactForm" action="https://formspree.io/f/xaqvaypr" method="POST" class="contact-form-card">
+                        <h3>Send a Direct Message</h3>
+                        <div class="form-row-2">
+                            <div class="field">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="field">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <div class="field">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="AI Systems Role / Project Collaboration" required>
                         </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about the role, project, or timeline..." required></textarea>
                         </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                        <p id="form-status"></p>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                     </form>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-text">
-                    <p>&copy; 2025 Mohamed Alaa. All rights reserved.</p>
-                    <p>Designed & Built with <i class="fas fa-heart"></i> by Mohamed Alaa</p>
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="Photo.jpg" alt="Mohamed Alaa" class="footer-avatar">
+                <div>
+                    <strong>Mohamed Alaa</strong>
+                    <span>Software &amp; AI Systems Engineer &middot; moshebl.site</span>
                 </div>
-                <div class="footer-social">
-                    <a href="https://github.com/moashebl" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/mohamed-alaa-shebl" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:mohamed.alaashebl5@gmail.com"><i class="fas fa-envelope"></i></a>
-                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 Mohamed Alaa Shebl. Built with custom 3D &amp; precision.</p>
+            <div class="footer-links">
+                <a href="https://github.com/moashebl" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohamed-alaa-shebl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:mo.alaashebl@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="Mohamed_Alaa_CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Download CV"><i class="fas fa-file-pdf"></i></a>
             </div>
         </div>
     </footer>
 
-    <!-- Project Modal -->
-    <div id="project-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-modal">&times;</span>
-            <div class="modal-body">
-                <div class="modal-gallery">
-                    <img id="modal-img-main" src="" alt="Project Screenshot">
+    <!-- Scroll-to-Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Back to top" type="button">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- PROJECT CASE STUDY MODAL -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeModalBtn" aria-label="Close modal" type="button">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-media-col" id="modalMediaCol">
+                    <div class="modal-main-wrap">
+                        <img id="modal-img-main" src="" alt="Project Screenshot">
+                    </div>
                     <div class="modal-thumbnails" id="modal-thumbnails"></div>
                 </div>
-                <div class="modal-info">
+                <div class="modal-info-col">
+                    <span class="modal-eyebrow" id="modal-period"></span>
                     <h2 id="modal-title">Project Title</h2>
                     <h4 id="modal-subtitle">Project Subtitle</h4>
-                    <div id="modal-description" class="modal-desc"></div>
-                    <div class="project-tags" id="modal-tags"></div>
-                    <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:1.5rem; position: relative; z-index: 100; cursor: pointer;"><i class="fab fa-github"></i> View Repository</a>
+                    <p id="modal-description" class="modal-desc"></p>
+                    <ul id="modal-highlights" class="modal-highlights"></ul>
+                    <div class="modal-tags" id="modal-tags"></div>
+                    <div class="modal-actions" id="modal-actions"></div>
                 </div>
             </div>
         </div>
     </div>
 
+    <!-- Three.js for WebGL 3D Core (with automatic pure-Canvas 3D fallback in script.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
